@@ -42,7 +42,7 @@ def root():
         {
             "app": APP_NAME,
             "release": RELEASE,
-            "message": "Python API deployed through Portiq auto-detection",
+            "message": "Python API deployed through Portiq auto-detection (pushed)",
             "env": {
                 "apiKeyConfigured": bool(API_KEY),
                 "pythonEnv": PYTHON_ENV,
